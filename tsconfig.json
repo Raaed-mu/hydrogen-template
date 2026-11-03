@@ -4,6 +4,10 @@
     "./**/*.ts",
     "./**/*.tsx"
   ],
+  "exclude": [
+    "node_modules",
+    "nexus-sentinel"
+  ],
   "compilerOptions": {
     "lib": [
       "DOM",
