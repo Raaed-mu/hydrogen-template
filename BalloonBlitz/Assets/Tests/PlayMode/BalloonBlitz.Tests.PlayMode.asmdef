@@ -1,0 +1,1 @@
+{ "name": "BalloonBlitz.Tests.PlayMode", "rootNamespace": "BalloonBlitz.Tests", "references": ["BalloonBlitz.Core", "BalloonBlitz.Runtime", "UnityEngine.TestRunner", "UnityEditor.TestRunner"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

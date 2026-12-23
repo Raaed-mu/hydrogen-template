@@ -1,0 +1,1 @@
+{ "name": "BalloonBlitz.Editor", "rootNamespace": "BalloonBlitz.EditorTools", "references": ["BalloonBlitz.Core", "BalloonBlitz.ProceduralArt", "BalloonBlitz.Runtime", "UnityEngine.UI", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"] }

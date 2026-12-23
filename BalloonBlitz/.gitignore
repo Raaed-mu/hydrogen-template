@@ -1,0 +1,27 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/MemoryCaptures/
+/Tools/**/bin/
+/Tools/**/obj/
+/Tools/out/
+*.csproj.user
+/*.csproj
+/*.sln
+/*.slnx
+.vs/
+.idea/
+.vscode/
+*.apk
+*.aab
+*.keystore
+__pycache__/
+/Tools/ArtPipeline/sources/
+/Tools/ArtPipeline/work/
+# Royalty-free source models: allowed in the shipped game, kept out of this public repository (see CREDITS.md)
+/Assets/Art/Vehicles/Vehicle_Coastline.fbx*
+/Assets/Art/Vehicles/Vehicle_Thunderbolt.fbx*
+/Assets/Art/Buildings/

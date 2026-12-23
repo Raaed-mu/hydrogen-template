@@ -1,0 +1,1 @@
+{ "name": "BalloonBlitz.Tests.EditMode", "rootNamespace": "BalloonBlitz.Tests", "references": ["BalloonBlitz.Core", "BalloonBlitz.ProceduralArt", "UnityEngine.TestRunner", "UnityEditor.TestRunner"], "includePlatforms": ["Editor"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }
