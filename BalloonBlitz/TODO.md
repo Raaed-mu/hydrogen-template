@@ -10,6 +10,7 @@
 - [ ] Compare with the reference video (file never received)
 - [ ] Characters: still the old procedural model, to be replaced
 - [ ] More building types; wind on foliage
+- [ ] Show the CC-BY credit for Riptide RS on an in-game credits screen before release
 
 ## Milestones
 - [ ] 1 Prototype: code complete and compiling; not yet run in Unity
